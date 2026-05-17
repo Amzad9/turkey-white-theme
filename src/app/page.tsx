@@ -42,7 +42,7 @@ export default function Home() {
                   src="/Chase-logo.png"
                   alt="Chase logo"
                   fill
-                  sizes="56px"
+                  sizes="100px"
                   className="object-contain"
                   priority
                 />
